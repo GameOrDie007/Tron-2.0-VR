@@ -1,0 +1,29 @@
+Tron 2.0 VR, a Game Or Die port
+Copyright (c) 2026 Game Or Die. All rights reserved.
+
+This download is free to install and play on your own computer.
+Nothing else is licensed. No part of it may be copied, shared from anywhere
+but Game Or Die's own release page, modified, decompiled, disassembled,
+reverse engineered, sold, re-uploaded or used in another project, in whole
+or in part, without Game Or Die's written permission.
+
+What this covers: Game Or Die's own work in this download: the VR mod, the
+Holodeck, Flynn's Arcade and its machines, the Game Or Die Features layer,
+the bots, Game Or Die Hands, the VR Options, the installers and scripts, the
+Game Tome's own pages, the models, the sounds and the art.
+
+What it does not cover, and grants no rights to: Tron 2.0 itself, its code
+and its data, the Tron arcade games, and their names and trademarks (they
+belong to their owners). Nothing of the game is in this download: you need
+your own copy of Tron 2.0.
+
+Other people's parts keep their own licenses: the OpenXR loader,
+Real-ESRGAN, Real-ESRGAN-ncnn-vulkan, ncnn, Microsoft's OpenMP runtime,
+stb_image and stb_image_write, the Chakra Petch font and the Godot XR Tools
+hands. They are listed in LICENSES\README.txt and their texts are in the
+LICENSES folder. Those licenses cover only those parts.
+
+The names "Tron 2.0 VR" and "Game Or Die", and the Game Or Die logo, are not
+licensed.
+
+THIS DOWNLOAD IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND.
